@@ -1,0 +1,22 @@
+# STM32CubeIDE build outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+
+# KiCad temporary/backup files
+*-backups/
+_autosave-*
+*.lck
+fp-info-cache
+*.kicad_prl
+
+# MATLAB/Simulink cache
+*.slxc
+slprj/
+*.asv

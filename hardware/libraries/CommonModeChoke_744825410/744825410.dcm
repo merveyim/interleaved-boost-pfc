@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 744825410
+D WE-CMB Common Mode Power Line Choke Size Typ XL; L = 10 mH; IR = 4,5 A; RDC = 70 m
+K
+F https://www.we-online.com/catalog/datasheet/744825410.pdf
+$ENDCMP
+#
+#End Doc Library

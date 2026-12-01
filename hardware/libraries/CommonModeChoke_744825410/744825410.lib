@@ -1,0 +1,25 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model 744825410
+#/15891378/2024788/2.50/4/2/Filter
+DEF 744825410 FL 0 30 Y Y 1 F N
+F0 "FL" 650 300 50 H V L CNN
+F1 "744825410" 650 200 50 H V L CNN
+F2 "744825410" 650 100 50 H I L CNN
+F3 "https://www.we-online.com/catalog/datasheet/744825410.pdf" 650 0 50 H I L CNN
+F4 "WE-CMB Common Mode Power Line Choke Size Typ XL; L = 10 mH; IR = 4,5 A; RDC = 70 m" 650 -100 50 H I L CNN "Description"
+F5 "35" 650 -200 50 H I L CNN "Height"
+F6 "" 650 -300 50 H I L CNN "Farnell Part Number"
+F7 "" 650 -400 50 H I L CNN "Farnell Price/Stock"
+F8 "Wurth Elektronik" 650 -500 50 H I L CNN "Manufacturer_Name"
+F9 "744825410" 650 -600 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X 1 1 0 -100 200 R 50 50 0 0 P
+X 2 2 800 -100 200 L 50 50 0 0 P
+X 3 3 800 0 200 L 50 50 0 0 P
+X 4 4 0 0 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 600 100 600 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library
